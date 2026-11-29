@@ -327,6 +327,7 @@ The last thing you probably need is another newsletter subscription. But these g
 	- [Upterm](https://github.com/railsware/upterm) : Upterm is an IDE in the world of terminals. Strictly speaking, it's both a terminal emulator and an interactive shell based on Electron
 	- [Hyper](https://hyper.is/) : A terminal built on web technologies.
 - [Postman](https://www.getpostman.com/) : Postman is the complete toolchain for API developers.
+- [BestJSON](https://bestjson.com/) : Free browser-based JSON formatting, validation and structural comparison with local input processing and no account requirement.
 - [Robomongo](https://robomongo.org/) : Native and cross-platform MongoDB management tool (Admin UI).
 - [Gitter](https://gitter.im/) : An instant messaging and chat room system for developers as well as GitHub users. Developer friendly with Markdown syntax support.
 * [Checkbot](https://www.checkbot.io/) : Browser extension that tests if your website follows 50+ SEO, speed and security best practices. Crawls your site checking multiple pages at once.
